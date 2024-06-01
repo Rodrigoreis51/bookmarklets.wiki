@@ -11,4 +11,4 @@ Não tem redirecionamento, cria o QR-Code direto para sua URL Escolhida.
 
 QR-Code
 
-`javascript:%20var%20t=((window.getSelection&&window.getSelection())||(document.getSelection&&document.getSelection())||(document.selection%20&&document.selection.createRange&&document.selection.createRange().text));%20if(t!='')%20{location.href='http://chart.apis.google.com/chart?cht=qr&chl=%20%27+t+%27&chs=250x250%27;}%20else%20{location.href=%27http://chart.apis.google.com/chart?cht=qr&chl=%27+escape(location.href)+%27&chs=250x250%27;};`
+`javascript:%20var%20t=((window.getSelection&&window.getSelection())||(document.getSelection&&document.getSelection())||(document.selection%20&&document.selection.createRange&&document.selection.createRange().text));%20if(t!='')%20{location.href='https://chart.googleapis.com/chart?cht=qr&chl=%20%27+t+%27&chs=250x250%27;}%20else%20{location.href=%27https://chart.googleapis.com/chart?cht=qr&chl=%27+escape(location.href)+%27&chs=250x250%27;};`
